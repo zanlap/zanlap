@@ -1,11 +1,12 @@
-👋 Hi, I'm Zanlap
-🧠 16 y/o   
-🎓 Computer science student
-💻 Building small projects
-📍 Slovenia
+👋 Hi, I'm **Zanlap**
 
-🚀 Learning & Using
-Python 🐍
-C++
-Git & GitHub
-VS Code
+🧠 16 y/o  
+🎓 Computer science student  
+🖥️ Building small projects  
+📍 Slovenia  
+
+🚀 Learning & Using  
+• Python 🐍  
+• C++  
+• Git & GitHub  
+• VS Code
