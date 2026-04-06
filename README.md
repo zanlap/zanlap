@@ -5,7 +5,7 @@ root@zanlap:~$ cat profile.txt
 Age: 16  
 Role: Computer Science Student  
 Focus: Cybersecurity  
-Projects: Random Stuff (mini py scripts, bat)
+Projects: Random Stuff (mini py scripts, bat)  
 Location: Slovenia  
 
 root@zanlap:~$ cat skills.txt  
