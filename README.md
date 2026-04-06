@@ -1,13 +1,15 @@
-👋 Hi, I'm **Zanlap**
+root@zanlap:~$ whoami
+Zanlap
 
-🧠 16 y/o  
-🎓 Computer science student
-⌨️ Cybersecurity
-🖥️ Building small projects  
-📍 Slovenia  
+root@zanlap:~$ cat profile.txt
+Age: 16
+Role: Computer Science Student
+Focus: Cybersecurity
+Projects: Building small tools & systems
+Location: Slovenia
 
-🚀 Learning & Using  
-• Python 🐍  
-• C++  
-• Git & GitHub  
-• VS Code
+root@zanlap:~$ cat skills.txt
+- Python
+- C++
+- Git & GitHub
+- VS Code
