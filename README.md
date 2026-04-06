@@ -1,7 +1,8 @@
 👋 Hi, I'm **Zanlap**
 
 🧠 16 y/o  
-🎓 Computer science student  
+🎓 Computer science student
+⌨️ Cybersecurity
 🖥️ Building small projects  
 📍 Slovenia  
 
